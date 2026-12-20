@@ -1,18 +1,13 @@
 #include <Arduino.h>
 
-// put function declarations here:
-int myFunction(int, int);
+// Kerangka awal proyek Secure Light Monitor.
+// Implementasi sensor LDR, LED Matrix 8x8 MAX7219, dan MQTT
+// akan ditambahkan setelah rangkaian dan pin GPIO ditetapkan.
 
 void setup() {
-  // put your setup code here, to run once:
-  int result = myFunction(2, 3);
+  // Belum ada inisialisasi perangkat keras.
 }
 
 void loop() {
-  // put your main code here, to run repeatedly:
-}
-
-// put function definitions here:
-int myFunction(int x, int y) {
-  return x + y;
+  // Belum ada logika utama.
 }
